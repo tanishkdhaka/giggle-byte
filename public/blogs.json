@@ -1,0 +1,118 @@
+{
+  "blogs": [
+    {
+      "id": 14,
+      "title": "Resin vs Powder Shilajit: Why Resin Is the Better Choice",
+      "slug": "resin-vs-powder-shilajit-why-resin-is-the-better-choice-now",
+      "date": "2025-12-30T08:32:04.177Z",
+      "updated_at": "2026-01-05T09:35:58.000Z",
+      "status": "approve",
+      "content": "<h2>Resin vs Powder Shilajit</h2><p>Shilajit is a natural mineral-rich substance sourced from the Himalayas and widely used in Ayurveda. It is available in resin and powder forms.</p><p><strong>Resin Shilajit</strong> is less processed, retains natural minerals and fulvic acid, and dissolves easily in warm water.</p><p><strong>Powder Shilajit</strong> is processed, may include additives, and can lose potency during drying.</p><p>Due to higher purity, absorption, and mineral content, resin Shilajit is generally considered the superior form.</p>",
+      "keywords": [
+        "resin shilajit",
+        "powder shilajit",
+        "himalayan shilajit",
+        "ayurvedic supplement"
+      ],
+      "description": "Compare resin vs powder Shilajit. Learn why resin form is purer, less processed, and preferred for daily Ayurvedic wellness.",
+      "image": "https://uploads.snapshophub.com/image/7b9f22c3-Herbal_Shilajit_Resin_Benefits-2025-12-30.webp",
+      "category": "2",
+      "comments": 2,
+      "comments_list": [
+        {
+          "user": "Amit K",
+          "comment": "Clear comparison between resin and powder. Very helpful for beginners.",
+          "date": "2026-01-06"
+        },
+        {
+          "user": "Neha S",
+          "comment": "Good explanation of processing differences. Easy to understand.",
+          "date": "2026-01-07"
+        }
+      ]
+    },
+
+    {
+      "id": 13,
+      "title": "Digital Knee CPM Therapy Machine Guide",
+      "slug": "digital-knee-cpm-therapy-recovery-device",
+      "date": "2025-11-26T07:00:40.739Z",
+      "updated_at": "2026-01-05T09:35:58.000Z",
+      "status": "approve",
+      "content": "<h2>What Is a CPM Machine?</h2><p>A CPM (Continuous Passive Motion) machine gently moves the knee joint after surgery to improve flexibility and reduce stiffness.</p><p>It is commonly used during post-surgical rehabilitation to support recovery and improve mobility.</p>",
+      "keywords": [
+        "cpm machine",
+        "knee therapy",
+        "physical rehabilitation"
+      ],
+      "description": "Learn how a digital knee CPM machine supports post-surgery recovery by improving joint mobility and flexibility.",
+      "image": "https://uploads.snapshophub.com/image/1a343dd4-cd18-40c2-a859-5c6d280ec477-snapshophub.com_(1)-2025-11-26.webp",
+      "category": "9",
+      "comments": 1,
+      "comments_list": [
+        {
+          "user": "Dr. Rahul",
+          "comment": "Useful overview for patients considering home rehabilitation devices.",
+          "date": "2026-01-04"
+        }
+      ]
+    },
+
+    {
+      "id": 12,
+      "title": "Woodpecker I-Sensor RVG Size 1 Overview",
+      "slug": "woodpecker-i-sensor-rvg-size-1-dental-guide",
+      "date": "2025-11-24T06:20:46.432Z",
+      "updated_at": "2026-01-05T09:35:58.000Z",
+      "status": "approve",
+      "content": "<h2>Digital Dental RVG Sensor</h2><p>The Woodpecker I-Sensor RVG Size 1 is a digital dental X-ray sensor designed for clear, fast, and accurate imaging in clinics.</p><p>It offers high resolution, durability, and compatibility with most dental imaging systems.</p>",
+      "keywords": [
+        "woodpecker rvg",
+        "digital dental x ray",
+        "dental imaging sensor"
+      ],
+      "description": "Overview of Woodpecker I-Sensor RVG Size 1 digital dental X-ray sensor for modern dental clinics.",
+      "image": "https://uploads.snapshophub.com/image/66e61b2a-7481-49c1-a58e-230fc4954ea4-snapshophub.com-2025-11-24.webp",
+      "category": "8",
+      "comments": 1,
+      "comments_list": [
+        {
+          "user": "DentalTech",
+          "comment": "Short and precise explanation. Covers the essentials well.",
+          "date": "2026-01-03"
+        }
+      ]
+    },
+
+    {
+      "id": 11,
+      "title": "Woodpecker MiniRay Portable Dental X-Ray",
+      "slug": "woodpecker-miniray-portable-dental-x-ray-pro",
+      "date": "2025-11-21T07:41:46.664Z",
+      "updated_at": "2026-01-05T09:35:58.000Z",
+      "status": "approve",
+      "content": "<h2>Portable Dental X-Ray Machine</h2><p>The Woodpecker MiniRay is a lightweight, handheld dental X-ray device designed for fast chairside imaging.</p><p>It provides low-radiation output, clear imaging, and portability for clinics and mobile dentistry.</p>",
+      "keywords": [
+        "portable dental x ray",
+        "handheld x ray machine",
+        "dental imaging"
+      ],
+      "description": "Woodpecker MiniRay portable dental X-ray machine for fast, low-radiation chairside imaging.",
+      "image": "https://uploads.snapshophub.com/image/c8ba1458-eaf4-492a-bf3a-e139f3ff8dd4-ssh_blog_banner_(1200x500)_(4)-2025-11-21.webp",
+      "category": "8",
+      "comments": 2,
+      "comments_list": [
+        {
+          "user": "Clinic Owner",
+          "comment": "Looks like a great option for mobile dental setups.",
+          "date": "2026-01-02"
+        },
+        {
+          "user": "Ankit D",
+          "comment": "Good summary without unnecessary technical overload.",
+          "date": "2026-01-05"
+        }
+      ]
+    }
+  ]
+}
