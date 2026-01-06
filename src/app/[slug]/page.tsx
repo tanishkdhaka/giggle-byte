@@ -66,7 +66,10 @@ export async function generateMetadata(context: { params: Promise<{ slug: string
     },
   };
 }
-
+const App = () => {
+  const rawHTML = '<p>Hello World</p>';
+  return <div dangerouslySetInnerHTML={{ __html: rawHTML }} />;
+};
  async function page( context: { params: Promise<{ slug: string }> }) {
   const { slug } = await context.params;
   const data = await getData();
@@ -78,19 +81,21 @@ export async function generateMetadata(context: { params: Promise<{ slug: string
 console.log(data.blogs);
 
   return (
-    <div>
-      <h1>Blog Slug: {slug}</h1>
+    <div className="flex w-full min-h-screen flex-col bg-zinc-50 font-sans dark:bg-black p-4">
+    
       {data.blogs
         .filter((blog: Blog) => blog.slug === slug)
         .map((blog: Blog) => (
-          <div key={blog.id}>
-           <h2>{blog.title}</h2>
+          <div key={blog.id} className="flex items-center flex-col max-w-3xl mx-auto p-4"> 
+           <h2 className="text-2xl">{blog.title}</h2>
            <Image src={blog.image} alt={blog.slug} height={300} width={300} />
-            <p>{blog.content}</p>
-            <div>
+           <div dangerouslySetInnerHTML={{ __html: blog.content }} />
+            <div className="border-t-2 mt-6">
+              <h1>Comments</h1>
               {blog.comments_list.map((comment, index) => (
                 <div key={index}>
-                  <div>
+
+                  <div className="border-t mt-4 pt-2 flex bg-white dark:bg-gray-800 p-2 rounded-lg shadow-sm text-black dark:text-white">
                     <strong>{comment.user}:</strong> {comment.comment} (
                     {new Date(comment.date).toLocaleDateString()})
                   </div>
